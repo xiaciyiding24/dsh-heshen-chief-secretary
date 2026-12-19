@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Heshen: chief secretary & mastermind",
+    "description": "Adds a heshen-chief-secretary skill: an executive chief-secretary and mastermind that drafts official documents, notices, requests, reports, speeches, minutes, Party-building copy, decks and analysis reports; manages teams, workload, delegation and follow-up, meeting booking and decision tracking, bookkeeping, tax, audit and reconciliation, tender analysis and bid scoring, invoice/itinerary collection and verification, formal correspondence, knowledge-base sync, scheduled tasks and work journals; plus poetry, translation, emotional support, web research, lifestyle advisory and PDF/Word/PPT reading. It runs in Mode B1 (python __main__.py call <tool>, 186 standard-library tools returning JSON), Mode B2 (stdio MCP server) or Mode A (pure-text/Markdown fallback when Python is unavailable); formal deliverables use standard official-document style with no persona voice, and decision authority always stays with the user. Invoked when you ask for a notice, minutes, a speech, a deck, bookkeeping, tender screening, invoice packing or a work journal; it spends extra model requests and local Python 3.9+ runs, and never sends mail or writes credentials in plain text — mail stays in dry-run unless SMTP is configured via HESHEN_ environment variables. No API key is required for local tools; credentialed integrations degrade to explicit manual steps.",
+    "detail": "docs/DETAIL.md"
+  }
+}
