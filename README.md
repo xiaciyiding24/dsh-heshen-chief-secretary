@@ -1,5 +1,8 @@
 # dsh-heshen-chief-secretary
 
+**GitHub / GitHub**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-heshen-chief-secretary/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-heshen-chief-secretary/releases/download/v0.1.0/dsh-heshen-chief-secretary-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-heshen-chief-secretary/releases/tag/v0.1.0)
+
+
 Drafts official documents, minutes and decks, and manages meetings, ledgers, tenders, invoices and team tasks through 186 stdlib-only tools.
 
 起草公文、纪要与 PPT，管理会议、账税、招投标、发票和团队任务，内置 186 个零依赖工具。
